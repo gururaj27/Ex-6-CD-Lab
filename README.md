@@ -13,7 +13,7 @@ To write a program to implement the back end of the compiler.
 6. Stop the program.
 # PROGRAM
 
-exp6-0103.txt
+exp6-0103.c
 
 ```
 #include <stdio.h>
@@ -85,6 +85,8 @@ t2 = t1 - c
 
 ```
 # OUTPUT
+
+<img width="1917" height="615" alt="image" src="https://github.com/user-attachments/assets/6419d874-05d5-4293-8124-aca1133cb397" />
 
 
 # Result
